@@ -1,0 +1,6 @@
+Sales Data Analysis 
+
+This project analyzes sales data using Python and Pandas.
+
+To run:
+python sales_analysis.py

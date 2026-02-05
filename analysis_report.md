@@ -1,4 +1,4 @@
-# Sales Data Analysis and Financial Insights
+# Sales Data Analysis 
 
 ## Objective
 The objective of this project is to analyze a sales dataset using Python and Pandas to understand basic financial performance.
